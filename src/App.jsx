@@ -7,7 +7,7 @@ import dessert1 from './assets/dessert-1.PNG'
 import dessert3 from './assets/dessert-3.jpg'
 import dessert2 from './assets/dessert-2.PNG'
 import dessert4 from './assets/dessert-4.PNG'
-import menu from  './assets/menucard.png'
+import menu1 from  './assets/menucard1.png'
 
 
 const BACKGROUND_MUSIC = '/song/Instrumental Music.m4a'
@@ -43,7 +43,7 @@ const experienceTimeline = [
   { en: 'Cleanup', ms: 'Pembersihan' },
 ]
 
-const bookingProcess = [
+const bookingProcess = [  
   { en: 'Choose your preferred date', ms: 'Pilih tarikh pilihan anda' },
   { en: 'Submit your enquiry', ms: 'Hantar pertanyaan anda' },
   { en: 'Consultation', ms: 'Perundingan' },
@@ -70,6 +70,14 @@ const termsContent = {
     {
       en: 'One date reschedule allowed with minimum 7 days notice',
       ms: 'Satu pertukaran tarikh dibenarkan dengan notis minimum 7 hari',
+    },
+    {
+      en: 'Full deposit refund is available if the cancellation is made more than 14 days before the event.',
+      ms: 'Pengembalian deposit penuh boleh diperolehi jika pembatalan dibuat lebih daripada 14 hari sebelum acara.',
+    },
+    {
+      en: 'Cancellations made within 14 days of the event are non-refundable.',
+      ms: 'Pembatalan dibuat dalam tempoh 14 hari sebelum acara adalah tidak boleh dikembalikan.',
     },
   ],
 }
@@ -118,7 +126,7 @@ const galleryImages = [
     alt: { en: 'Rantau dessert detail', ms: 'Perincian pencuci mulut Rantau' },
   },
   {
-    src: menu,
+    src: menu1,
     alt: { en: 'Rantau dessert detail', ms: 'Perincian pencuci mulut Rantau' },
   },
 ]
@@ -178,6 +186,11 @@ const themeOptions = [
   { value: 'Other', en: 'Other', ms: 'Lain-lain' },
 ]
 
+const menuOptions = [
+  { value: 'RANTAU Signature Menu', en: 'RANTAU Signature Menu', ms: 'Menu Signature RANTAU' },
+  { value: 'Custom menu', en: 'Custom menu', ms: 'Menu khas' },
+]
+
 const uiCopy = {
   en: {
     bookNav: 'Booking',
@@ -187,7 +200,7 @@ const uiCopy = {
       'Rantau by Chef Haziq brings refined Malay cuisine to your table — bespoke menus, elegant plating, and intimate dining for homes, celebrations, and executive gatherings.',
     viewMenu: 'View Gallery',
     bookNow: 'Book Now',
-    heroCta: 'Ready to experience Malaysian fine dining like never before?',
+    heroCta: 'Ready to experience modern Malay fine dining in the comfort of your home?',
     sectionKicker: 'Rantau',
     contactTitle: 'Ready to experience Malay private dining like never before.',
     contactSub:
@@ -195,7 +208,7 @@ const uiCopy = {
     formName: 'Name',
     formDestination: 'Destination',
     formMenu: 'Menu',
-    formMenuPlaceholder: 'Preferred dishes or menu package',
+    formMenuPlaceholder: 'Select menu',
     formPax: 'Pax',
     formDate: 'Date',
     formTheme: 'Theme',
@@ -264,7 +277,7 @@ const uiCopy = {
       'Rantau by Chef Haziq membawa masakan Melayu yang halus ke meja anda — menu khas, hidangan elegan, dan pengalaman makan malam peribadi untuk rumah, sambutan, dan mesyuarat eksekutif.',
     viewMenu: 'Lihat Galeri',
     bookNow: 'Tempah Sekarang',
-    heroCta: 'Bersedia untuk merasai hidangan Malaysia moden yang tiada tandingan?',
+    heroCta: 'Bersedia untuk menikmati pengalaman santapan mewah Melayu moden dalam keselesaan di kediaman anda?',
     sectionKicker: 'Rantau',
     contactTitle: 'Bersedia untuk menikmati pengalaman santapan peribadi Melayu yang belum pernah anda rasai sebelum ini.',
     contactSub:
@@ -272,7 +285,7 @@ const uiCopy = {
     formName: 'Nama',
     formDestination: 'Destinasi',
     formMenu: 'Menu',
-    formMenuPlaceholder: 'Hidangan pilihan atau pakej menu',
+    formMenuPlaceholder: 'Pilih menu',
     formPax: 'Bilangan Tetamu',
     formDate: 'Tarikh',
     formTheme: 'Tema',
@@ -377,9 +390,10 @@ const faqs = [
   {
     q: { en: 'How does private dining works?', ms:'Bagaimanakah konsep makan secara peribadi berfungsi?'},
     a: {
-      en: 'Once your booking is confirmed, I’ll handle everything from ingredient sourcing and preparation to cooking, plating, and kitchen cleanup. I typically arrive at your home around 4–5 hours before the dining experience to prepare everything fresh on-site. All you need to do is relax and enjoy a restaurant-quality dining experience in the comfort of your own home.'},
-      ms: 'Sebaik sahaja tempahan anda disahkan, saya akan menguruskan segala-galanya—daripada mendapatkan dan menyediakan bahan-bahan hinggalah kepada proses memasak, menghidang, serta mengemas dapur. Biasanya, saya akan tiba di kediaman anda kira-kira 4 hingga 5 jam sebelum waktu makan untuk menyediakan segala hidangan secara segar di lokasi. Anda hanya perlu berehat dan menikmati pengalaman menjamu selera bertaraf restoran dalam keselesaan kediaman anda sendiri.'},
-  
+      en: 'Once your booking is confirmed, I’ll handle everything from ingredient sourcing and preparation to cooking, plating, and kitchen cleanup. I typically arrive at your home around 4–5 hours before the dining experience to prepare everything fresh on-site. All you need to do is relax and enjoy a restaurant-quality dining experience in the comfort of your own home.',
+      ms: 'Sebaik sahaja tempahan anda disahkan, saya akan menguruskan segala-galanya—daripada mendapatkan dan menyediakan bahan-bahan hinggalah kepada proses memasak, menghidang, serta mengemas dapur. Biasanya, saya akan tiba di kediaman anda kira-kira 4 hingga 5 jam sebelum waktu makan untuk menyediakan segala hidangan secara segar di lokasi. Anda hanya perlu berehat dan menikmati pengalaman menjamu selera bertaraf restoran dalam keselesaan kediaman anda sendiri.'
+    },
+  },
   {
     q: { en: 'How long is the dinner?', ms: 'Berapa lama tempoh makan malam?' },
     a: {
@@ -447,7 +461,7 @@ function ReservationForm({ lang, t }) {
   function handleSubmit(e) {
     e.preventDefault()
 
-    if (!form.name.trim() || !form.destination.trim() || !form.pax || !form.date || !form.theme) {
+    if (!form.name.trim() || !form.destination.trim() || !form.menu || !form.pax || !form.date || !form.theme) {
       setError(t.formRequired)
       return
     }
@@ -456,12 +470,16 @@ function ReservationForm({ lang, t }) {
       themeOptions.find((option) => option.value === form.theme)?.[lang === 'ms' ? 'ms' : 'en'] ||
       form.theme
 
+    const menuLabel =
+      menuOptions.find((option) => option.value === form.menu)?.[lang === 'ms' ? 'ms' : 'en'] ||
+      form.menu
+
     const message = [
       `*${t.whatsappMessageTitle}*`,
       '',
       `*${t.formName}:* ${form.name.trim()}`,
       `*${t.formDestination}:* ${form.destination.trim()}`,
-      `*${t.formMenu}:* ${form.menu.trim() || '—'}`,
+      `*${t.formMenu}:* ${menuLabel}`,
       `*${t.formPax}:* ${form.pax}`,
       `*${t.formDate}:* ${form.date}`,
       `*${t.formTheme}:* ${themeLabel}`,
@@ -504,15 +522,23 @@ function ReservationForm({ lang, t }) {
         </label>
 
         <label className="block space-y-2 sm:col-span-2">
-          <span className="text-sm font-medium text-[#e8d4a8]">{t.formMenu}</span>
-          <textarea
+          <span className="text-sm font-medium text-[#e8d4a8]">
+            {t.formMenu} <span className="text-rantau-gold">*</span>
+          </span>
+          <select
             name="menu"
             value={form.menu}
             onChange={handleChange}
-            rows={3}
-            className={`${inputClass} resize-y`}
-            placeholder={t.formMenuPlaceholder}
-          />
+            required
+            className={inputClass}
+          >
+            <option value="">{t.formMenuPlaceholder}</option>
+            {menuOptions.map((option) => (
+              <option key={option.value} value={option.value}>
+                {option[lang === 'ms' ? 'ms' : 'en']}
+              </option>
+            ))}
+          </select>
         </label>
 
         <label className="block space-y-2">
