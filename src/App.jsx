@@ -136,10 +136,10 @@ const clientVideos = [
     src: '/videos/vidclient-cp.mp4',
     title: { en: 'Dinner ', ms: 'Makan malam' },
   },
-  {
-    src: '/videos/vidclient-cp-3.mp4',
-    title: { en: 'Dinner ', ms: 'Makan malam' },
-  },
+  // {
+  //   src: '/videos/vidclient-cp-3.mp4',
+  //   title: { en: 'Dinner ', ms: 'Makan malam' },
+  // },
   {
     src: '/videos/vidclient-cp-4.mp4',
     title: { en: 'Dinner ', ms: 'Makan malam' },
