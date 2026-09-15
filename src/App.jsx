@@ -11,6 +11,7 @@ import menu1 from  './assets/menucard1.png'
 
 
 const BACKGROUND_MUSIC = '/song/Instrumental Music.m4a'
+const RANTAU_SITE_URL = 'https://rantauprivatedining.com/'
 
 function pick(copy, lang) {
   return copy[lang] ?? copy.en
@@ -1002,11 +1003,13 @@ function HeroSection({ lang, t }) {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, ease: 'easeOut' }}
         >
-          <img
-            src={logoRantau}
-            alt={t.logoHeroAlt}
-            className="mx-auto w-[min(88vw,340px)] drop-shadow-[0_8px_32px_rgba(196,163,90,0.25)] md:w-[380px]"
-          />
+          <a href={RANTAU_SITE_URL} target="_blank" rel="noreferrer" className="block">
+            <img
+              src={logoRantau}
+              alt={t.logoHeroAlt}
+              className="mx-auto w-[min(88vw,340px)] drop-shadow-[0_8px_32px_rgba(196,163,90,0.25)] md:w-[380px]"
+            />
+          </a>
         </motion.div>
 
         <div className="max-w-xl text-center md:text-left">
@@ -1262,15 +1265,17 @@ function App() {
       <BackgroundMusic pauseLabel={t.pauseMusic} playLabel={t.playMusic} />
       <header className="sticky top-0 z-40 border-b border-[#c4a35a]/20 bg-[#121110]/80 backdrop-blur-md">
         <nav className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-5 py-3 md:px-8">
-          <a href="#hero" className="flex shrink-0 items-center gap-3">
+          <a
+            href={RANTAU_SITE_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="flex shrink-0 items-center gap-3 transition hover:opacity-90"
+          >
             <img
               src={logoRantau}
-              alt="Rantau by Chef Haziq"
-              className="h-12 w-12 rounded-sm object-cover md:h-14 md:w-14"
+              alt="Rantau by Chef Haziq — Private Dining"
+              className="h-12 w-auto max-w-[120px] object-contain md:h-14 md:max-w-[140px]"
             />
-            <span className="hidden font-brand text-lg font-semibold tracking-[0.12em] text-[#e8d4a8] sm:block">
-              RANTAU
-            </span>
           </a>
           <ul className="hidden gap-5 text-sm text-neutral-300 lg:flex">
             {navItems.map((item) => (
@@ -1608,7 +1613,13 @@ function App() {
       <footer className="border-t border-[#c4a35a]/20">
         <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-8 md:flex-row md:items-center md:justify-between md:px-8">
           <div className="flex items-center gap-3">
-            <img src={logoRantau} alt="" className="h-10 w-10 rounded-sm object-cover opacity-90" aria-hidden="true" />
+            <a href={RANTAU_SITE_URL} target="_blank" rel="noreferrer" className="shrink-0 transition hover:opacity-90">
+              <img
+                src={logoRantau}
+                alt="Rantau by Chef Haziq"
+                className="h-12 w-auto max-w-[100px] object-contain opacity-90"
+              />
+            </a>
             <p className="text-sm text-neutral-400">
               © {new Date().getFullYear()} Rantau by Chef Haziq. {t.footerRights}
             </p>
