@@ -20,7 +20,6 @@ function pick(copy, lang) {
 const navItems = [
   { id: 'about', en: 'About', ms: 'Tentang' },
   { id: 'services', en: 'Services', ms: 'Perkhidmatan' },
-  { id: 'testimonials', en: 'Testimonials', ms: 'Testimoni' },
   { id: 'gallery', en: 'Gallery', ms: 'Galeri' },
   { id: 'faq', en: 'FAQ', ms: 'Soalan Lazim' },
   { id: 'contact', en: 'Contact', ms: 'Hubungi' },
@@ -55,38 +54,60 @@ const bookingProcess = [
 const termsContent = {
   reservation: [
     {
-      en: '50% deposit required',
-      ms: 'Deposit 50% diperlukan',
+      en: 'Your date is only confirmed once the required payment has been received.',
+      ms: 'Tarikh anda hanya disahkan selepas pembayaran yang diperlukan diterima.',
     },
     {
-      en: 'Reservation confirmed only after deposit received',
-      ms: 'Tempahan disahkan hanya selepas deposit diterima',
+      en: 'Bookings made within 3 months of the event require a 50% deposit.',
+      ms: 'Tempahan yang dibuat dalam tempoh 3 bulan sebelum acara memerlukan deposit 50%.',
+    },
+    {
+      en: 'Bookings made more than 3 months in advance require a 20% reservation fee to secure the date.',
+      ms: 'Tempahan yang dibuat lebih daripada 3 bulan lebih awal memerlukan yuran tempahan 20% untuk menempah tarikh.',
+    },
+    {
+      en: 'Tentative dates may be held for up to 48 hours, subject to availability.',
+      ms: 'Tarikh tentatif boleh ditahan sehingga 48 jam, tertakluk kepada ketersediaan.',
     },
   ],
   cancellation: [
     {
-      en: 'Deposit is non-refundable',
-      ms: 'Deposit tidak boleh dikembalikan',
+      en: '7 days before the event: Cancellation may be eligible for a refund or transfer, subject to the circumstances.',
+      ms: '7 hari sebelum acara: Pembatalan mungkin layak untuk bayaran balik atau pemindahan, tertakluk kepada keadaan.',
     },
     {
-      en: 'One date reschedule allowed with minimum 7 days notice',
-      ms: 'Satu pertukaran tarikh dibenarkan dengan notis minimum 7 hari',
+      en: '6 days before the event: Deposit is non-refundable.',
+      ms: '6 hari sebelum acara: Deposit tidak boleh dikembalikan.',
     },
     {
-      en: 'Full deposit refund is available if the cancellation is made more than 14 days before the event.',
-      ms: 'Pengembalian deposit penuh boleh diperolehi jika pembatalan dibuat lebih daripada 14 hari sebelum acara.',
+      en: 'If the deposit does not cover actual non-recoverable costs already incurred for the booking, the remaining amount may be charged separately.',
+      ms: 'Jika deposit tidak menampung kos sebenar yang tidak dapat dipulihkan yang telah ditanggung untuk tempahan, baki jumlah tersebut mungkin dikenakan secara berasingan.',
+    },
+  ],
+  postponement: [
+    {
+      en: 'We understand that unexpected circumstances may occur. Requests to postpone will be considered case by case and subject to availability.',
+      ms: 'Kami memahami bahawa keadaan tidak dijangka boleh berlaku. Permohonan untuk menangguhkan akan dipertimbangkan mengikut kes dan tertakluk kepada ketersediaan.',
     },
     {
-      en: 'Cancellations made within 14 days of the event are non-refundable.',
-      ms: 'Pembatalan dibuat dalam tempoh 14 hari sebelum acara adalah tidak boleh dikembalikan.',
+      en: 'The deposit may be transferred to the new date rather than refunded.',
+      ms: 'Deposit boleh dipindahkan ke tarikh baharu dan bukan dikembalikan.',
+    },
+    {
+      en: 'For last-minute postponements, any actual non-recoverable costs already incurred may be charged separately.',
+      ms: 'Untuk penangguhan saat akhir, sebarang kos sebenar yang tidak dapat dipulihkan yang telah ditanggung mungkin dikenakan secara berasingan.',
+    },
+    {
+      en: 'One date reschedule allowed with minimum 7 days notice.',
+      ms: 'Satu pertukaran tarikh dibenarkan dengan notis minimum 7 hari.',
     },
   ],
 }
 
 const reservationPolicies = [
   {
-    en: 'Maximum capacity: up to 5 guests per dining experience.',
-    ms: 'Kapasiti maksimum: sehingga 5 tetamu setiap pengalaman makan.',
+    en: 'Maximum capacity: up to 12 guests per dining experience.',
+    ms: 'Kapasiti maksimum: sehingga 12 tetamu setiap pengalaman makan.',
   },
   {
     en: 'Minimum booking: 14 days before the event.',
@@ -247,10 +268,10 @@ const uiCopy = {
     servicesTitle: 'What Makes Rantau Different',
     timelineTitle: 'The Timeline',
     bookingTitle: 'Booking Process',
-    termsTitle: 'Terms & Conditions',
+    termsTitle: 'BOOKING & CANCELLATION POLICY',
     termsReservation: 'Reservation',
     termsCancellation: 'Cancellation',
-    testimonialsTitle: 'Trusted by Premium Clients',
+    termsPostponement: 'Postponement / Rescheduling',
     galleryTitle: 'Gallery',
     experienceMenuTitle: 'The RANTAU Experience ⭐',
     experienceMenuText:
@@ -327,7 +348,7 @@ const uiCopy = {
     termsTitle: 'Terma & Syarat',
     termsReservation: 'Tempahan',
     termsCancellation: 'Pembatalan',
-    testimonialsTitle: 'Dipercayai oleh Pelanggan Premium',
+    termsPostponement: 'Penangguhan / Pertukaran Tarikh',
     galleryTitle: 'Galeri',
     experienceMenuTitle: 'Pengalaman RANTAU ⭐',
     experienceMenuText:
@@ -349,36 +370,12 @@ const uiCopy = {
   },
 }
 
-const testimonials = [
-  {
-    name: 'Amina R.',
-    review: {
-      en: 'Every dish served was a winner and packed with flavor. The vibe was like having a Michelin-standard dinner at home.',
-      ms: 'Setiap hidangan dihidang memang win dan penuh rasa. Vibe dia seperti makan malam bertaraf Michelin di rumah.',
-    },
-  },
-  {
-    name: 'Harith ',
-    review: {
-      en: 'Chef service for our executive dinner was flawless. Seamless setup, outstanding taste, premium hospitality.',
-      ms: 'Perkhidmatan chef untuk makan malam eksekutif kami sangat sempurna. Persediaan lancar, rasa hebat, layanan premium.',
-    },
-  },
-  {
-    name: 'Nadia ',
-    review: {
-      en: 'From menu customization to final dessert, the experience was intimate, elegant, and unforgettable.',
-      ms: 'Dari penyesuaian menu hingga pencuci mulut terakhir, pengalaman itu intim, elegan, dan tidak dapat dilupakan.',
-    },
-  },
-]
-
 const faqs = [
   {
     q: { en: 'Do you travel outside KL?', ms: 'Adakah anda berkhidmat di luar KL?' },
     a: {
-      en: 'Complimentary travel within Kuala Lumpur and selected nearby areas in Selangor. We are not cover out of Kuala Lumpur and Selangor. Please contact to confirm your location.',
-      ms: 'Perjalanan percuma dalam Kuala Lumpur dan kawasan terpilih di Selangor. Tidak beroperasi diluar Kuala Lumpur dan Selangor. Sila hubungi kami untuk mengesahkan lokasi anda.',
+      en: 'There is no travel charge within Kuala Lumpur. Travel within Selangor will incur a charge. Please contact us to confirm your location.',
+      ms: 'Kawasan Kuala Lumpur tiada caj dikenakan, dan kawasan Selangor akan dikenakan caj. Sila hubungi kami untuk mengesahkan lokasi anda.',
     },
   },
   {
@@ -1414,7 +1411,7 @@ function App() {
         </Section>
 
         <Section id="terms" kicker={t.sectionKicker} title={t.termsTitle}>
-          <div className="grid gap-6 md:grid-cols-2">
+          <div className="grid gap-6 lg:grid-cols-3">
             <article className="rounded-2xl border border-[#c4a35a]/25 bg-[#1a1816]/70 p-6 backdrop-blur-sm">
               <h3 className="text-xl font-semibold text-[#f5eed8]">{t.termsReservation}</h3>
               <div className="mt-4">
@@ -1425,6 +1422,12 @@ function App() {
               <h3 className="text-xl font-semibold text-[#f5eed8]">{t.termsCancellation}</h3>
               <div className="mt-4">
                 <BulletList items={termsContent.cancellation} lang={lang} />
+              </div>
+            </article>
+            <article className="rounded-2xl border border-[#c4a35a]/25 bg-[#1a1816]/70 p-6 backdrop-blur-sm">
+              <h3 className="text-xl font-semibold text-[#f5eed8]">{t.termsPostponement}</h3>
+              <div className="mt-4">
+                <BulletList items={termsContent.postponement} lang={lang} />
               </div>
             </article>
           </div>
@@ -1484,35 +1487,6 @@ function App() {
               goToVideoLabel={t.goToVideo}
               viewVideoLabel={t.viewVideo}
             />
-          </div>
-        </Section>
-
-        <Section id="testimonials" kicker={t.sectionKicker} title={t.testimonialsTitle}>
-          <div className="mb-8 flex flex-wrap gap-3 text-sm text-neutral-500">
-            {['Aurelia Hotels', 'Nexa Group', 'The Ashford Family Office', 'Lumiere Events'].map(
-              (client) => (
-                <span key={client} className="rounded-full border border-[#c4a35a]/30 bg-[#1a1816]/50 px-4 py-2 text-neutral-400">
-                  {client}
-                </span>
-              ),
-            )}
-          </div>
-          <div className="grid gap-5 md:grid-cols-3">
-            {testimonials.map((item, index) => (
-              <motion.article
-                key={item.name}
-                className="rounded-2xl border border-[#c4a35a]/25 bg-[#1a1816]/70 p-6 backdrop-blur-sm"
-                variants={sectionItem}
-                initial="hidden"
-                whileInView="show"
-                viewport={{ once: false, amount: 0.2 }}
-                transition={{ delay: index * 0.1 }}
-              >
-                <p className="text-rantau-gold">★★★★★</p>
-                <p className="mt-3 text-neutral-400">{pick(item.review, lang)}</p>
-                <p className="mt-4 text-sm font-semibold text-[#f5eed8]">{item.name}</p>
-              </motion.article>
-            ))}
           </div>
         </Section>
 
@@ -1579,7 +1553,7 @@ function App() {
                   </a>
                   <a
                     className="block transition hover:text-[#9a7b3c]"
-                    href="https://www.tiktok.com/@rantau.bychefhaziq?_r=1&_t=ZS-97usG6SXZ2K"
+                    href="https://www.tiktok.com/@haziqdanishhh"
                     target="_blank"
                     rel="noreferrer"
                   >
