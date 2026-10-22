@@ -1605,7 +1605,7 @@ function App() {
             <a href={buildWhatsAppUrl(t.whatsappPrefill)} target="_blank" rel="noreferrer" className="hover:text-rantau-gold">
               WhatsApp
             </a>
-            <a href="https://www.tiktok.com/@rantau.bychefhaziq?_r=1&_t=ZS-97usG6SXZ2K" className="hover:text-rantau-gold">
+            <a href="https://www.tiktok.com/@haziqdanishhh?_r=1&_t=ZS-9AZujh81E64" className="hover:text-rantau-gold">
              TikTok
             </a>
           </div>
