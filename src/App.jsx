@@ -1474,7 +1474,7 @@ function App() {
             </article>
           </div>
 
-          <div className="mt-12">
+          {/* <div className="mt-12">
             <h3 className="text-xl font-semibold text-[#f5eed8]">{t.galleryVideosTitle}</h3>
             <p className="mt-2 max-w-2xl text-sm text-neutral-400">{t.galleryVideosSub}</p>
             <VideoCarousel
@@ -1487,7 +1487,7 @@ function App() {
               goToVideoLabel={t.goToVideo}
               viewVideoLabel={t.viewVideo}
             />
-          </div>
+          </div> */}
         </Section>
 
         <Section id="faq" kicker={t.sectionKicker} title={t.faqTitle}>
